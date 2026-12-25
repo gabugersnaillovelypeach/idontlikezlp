@@ -44,3 +44,16 @@ art by rock
 <img width="720" height="466" alt="Screenshot_2026-12-05-18-30-13-99" src="https://github.com/user-attachments/assets/1fd7e703-d998-498a-9d66-678a08d437b9" />
 
 art by kuh
+
+***
+
+<img width="1080" height="1080" alt="50e52d435ac844a9bfbc958b95c89a14" src="https://github.com/user-attachments/assets/6359991a-04ef-49bd-83a7-74523f212749" />
+
+art by HAYYYY 
+
+<img width="1080" height="1080" alt="9905d13088644a98990e4026ef7f9cf2" src="https://github.com/user-attachments/assets/e54cbfa5-ef48-406d-aa8a-23ec47d6b4bd" />
+
+<img width="735" height="769" alt="0e51879969b8d631de6459c395917718" src="https://github.com/user-attachments/assets/d7c00d41-d1d0-4b90-a68f-e0a977000e80" />
+
+<img width="735" height="769" alt="0e51879969b8d631de6459c395917718" src="https://github.com/user-attachments/assets/998f86c5-ecef-4a09-a42d-22c9083c3d83" />
+ok that all
